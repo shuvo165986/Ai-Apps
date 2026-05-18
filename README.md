@@ -108,3 +108,4 @@ Give this repository a ⭐
 Share it with others
 Follow for more AI projects
 ⚡ “Building AI solutions for health, food, and the future.”
+https://github.com/shuvo165986/AI-Apps/blob/main/689013304_964794556143420_3460573273830530787_n.jpg?raw=true
